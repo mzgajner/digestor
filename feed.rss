@@ -4,7 +4,7 @@
     <description><![CDATA[Radijska oddaja o računalniških igrah in z njimi povezanimi družbenimi fenomeni.]]></description>
     <link>https://radiostudent.si/kultura/pritiskavec-gold</link>
     <generator>mzgajner/digestor</generator>
-    <lastBuildDate>Thu, 12 Nov 2026 12:49:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 12 Nov 2026 13:22:05 GMT</lastBuildDate>
     <author><![CDATA[Domen Mohorič, Rasto Pahor, Tadej Pavkovič in Mato Žgajner]]></author>
     <pubDate>Tue, 10 Nov 2026 19:00:00 GMT</pubDate>
     <copyright><![CDATA[Radio Študent, 2024]]></copyright>
@@ -34,6 +34,9 @@
       <pubDate>Tue, 10 Nov 2026 19:00:00 GMT</pubDate>
       <enclosure url="https://radiostudent.si/sites/default/files/posnetki/pritiskavec-gold/2026-11-10-pritiskavec-gold-kroznik-prvobitne-juhe.mp3" length="144344337" type="audio/mpeg"/>
       <dc:description>&lt;p&gt;Igrali se bomo boga. Pod prste sta nam prišli Thrive in Pathogenic, dve precej različni igri s podobno nalogo - usmerjaj organizem skozi evolucijo in mu pomagaj preživeti.&lt;/p&gt;&lt;p&gt;V oddaji omenjene reči:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Thrive (&lt;a href=&quot;https://www.revolutionarygamesstudio.com/&quot;&gt;uradna stran&lt;/a&gt;, &lt;a href=&quot;https://github.com/Revolutionary-Games/Thrive/releases&quot;&gt;GitHub&lt;/a&gt;, &lt;a href=&quot;https://store.steampowered.com/app/1779200/Thrive/&quot;&gt;Steam&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;Pathogenic (&lt;a href=&quot;https://pathogenicgame.com/&quot;&gt;uradna stran&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Pathogenic_(video_game)&quot;&gt;Wikipedija&lt;/a&gt;, &lt;a href=&quot;https://store.steampowered.com/app/3808690/Pathogenic/&quot;&gt;Steam&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;Spore (&lt;a href=&quot;https://en.wikipedia.org/wiki/Spore_(2008_video_game)&quot;&gt;Wikipedija&lt;/a&gt;, &lt;a href=&quot;https://store.steampowered.com/app/17390/SPORE/&quot;&gt;Steam&lt;/a&gt;)&lt;/li&gt;&lt;/ul&gt;</dc:description>
+      <podcast:transcript url="https://pritiskavec.z0.si/podcast/transcripts/112623.vtt" type="text/vtt" language="sl"/>
+      <podcast:transcript url="https://pritiskavec.z0.si/podcast/transcripts/112623.srt" type="application/x-subrip" language="sl"/>
+      <podcast:transcript url="https://pritiskavec.z0.si/podcast/transcripts/112623.json" type="application/json" language="sl"/>
       <itunes:author>Domen Mohorič, Tadej Pavković in Mato Žgajner</itunes:author>
       <itunes:subtitle>Preusmerjamo evolucijo in spajamo gene v dveh evolucijskih igrah</itunes:subtitle>
       <itunes:summary>Preusmerjamo evolucijo in spajamo gene v dveh evolucijskih igrah</itunes:summary>
