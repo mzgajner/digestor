@@ -4,9 +4,9 @@
     <description><![CDATA[Radijska oddaja o računalniških igrah in z njimi povezanimi družbenimi fenomeni.]]></description>
     <link>https://radiostudent.si/kultura/pritiskavec-gold</link>
     <generator>mzgajner/digestor</generator>
-    <lastBuildDate>Fri, 16 Oct 2026 09:59:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 12 Nov 2026 12:49:01 GMT</lastBuildDate>
     <author><![CDATA[Domen Mohorič, Rasto Pahor, Tadej Pavkovič in Mato Žgajner]]></author>
-    <pubDate>Tue, 13 Oct 2026 18:00:00 GMT</pubDate>
+    <pubDate>Tue, 10 Nov 2026 19:00:00 GMT</pubDate>
     <copyright><![CDATA[Radio Študent, 2024]]></copyright>
     <language><![CDATA[sl]]></language>
     <category><![CDATA[Video Games]]></category>
@@ -25,6 +25,22 @@
       <itunes:category text="Video Games"/>
     </itunes:category>
     <itunes:image href="https://pritiskavec.z0.si/logo.png"/>
+    <item>
+      <title><![CDATA[Krožnik prvobitne juhe]]></title>
+      <description><![CDATA[<p>Igrali se bomo boga. Pod prste sta nam prišli Thrive in Pathogenic, dve precej različni igri s podobno nalogo - usmerjaj organizem skozi evolucijo in mu pomagaj preživeti.</p><p>V oddaji omenjene reči:</p><ul><li>Thrive (<a href="https://www.revolutionarygamesstudio.com/">uradna stran</a>, <a href="https://github.com/Revolutionary-Games/Thrive/releases">GitHub</a>, <a href="https://store.steampowered.com/app/1779200/Thrive/">Steam</a>)</li><li>Pathogenic (<a href="https://pathogenicgame.com/">uradna stran</a>, <a href="https://en.wikipedia.org/wiki/Pathogenic_(video_game)">Wikipedija</a>, <a href="https://store.steampowered.com/app/3808690/Pathogenic/">Steam</a>)</li><li>Spore (<a href="https://en.wikipedia.org/wiki/Spore_(2008_video_game)">Wikipedija</a>, <a href="https://store.steampowered.com/app/17390/SPORE/">Steam</a>)</li></ul>]]></description>
+      <link>https://radiostudent.si/kultura/pritiskavec-gold/kroznik-prvobitne-juhe</link>
+      <guid isPermaLink="false">112623</guid>
+      <dc:creator><![CDATA[Domen Mohorič, Tadej Pavković in Mato Žgajner]]></dc:creator>
+      <pubDate>Tue, 10 Nov 2026 19:00:00 GMT</pubDate>
+      <enclosure url="https://radiostudent.si/sites/default/files/posnetki/pritiskavec-gold/2026-11-10-pritiskavec-gold-kroznik-prvobitne-juhe.mp3" length="144344337" type="audio/mpeg"/>
+      <dc:description>&lt;p&gt;Igrali se bomo boga. Pod prste sta nam prišli Thrive in Pathogenic, dve precej različni igri s podobno nalogo - usmerjaj organizem skozi evolucijo in mu pomagaj preživeti.&lt;/p&gt;&lt;p&gt;V oddaji omenjene reči:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Thrive (&lt;a href=&quot;https://www.revolutionarygamesstudio.com/&quot;&gt;uradna stran&lt;/a&gt;, &lt;a href=&quot;https://github.com/Revolutionary-Games/Thrive/releases&quot;&gt;GitHub&lt;/a&gt;, &lt;a href=&quot;https://store.steampowered.com/app/1779200/Thrive/&quot;&gt;Steam&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;Pathogenic (&lt;a href=&quot;https://pathogenicgame.com/&quot;&gt;uradna stran&lt;/a&gt;, &lt;a href=&quot;https://en.wikipedia.org/wiki/Pathogenic_(video_game)&quot;&gt;Wikipedija&lt;/a&gt;, &lt;a href=&quot;https://store.steampowered.com/app/3808690/Pathogenic/&quot;&gt;Steam&lt;/a&gt;)&lt;/li&gt;&lt;li&gt;Spore (&lt;a href=&quot;https://en.wikipedia.org/wiki/Spore_(2008_video_game)&quot;&gt;Wikipedija&lt;/a&gt;, &lt;a href=&quot;https://store.steampowered.com/app/17390/SPORE/&quot;&gt;Steam&lt;/a&gt;)&lt;/li&gt;&lt;/ul&gt;</dc:description>
+      <itunes:author>Domen Mohorič, Tadej Pavković in Mato Žgajner</itunes:author>
+      <itunes:subtitle>Preusmerjamo evolucijo in spajamo gene v dveh evolucijskih igrah</itunes:subtitle>
+      <itunes:summary>Preusmerjamo evolucijo in spajamo gene v dveh evolucijskih igrah</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:duration>01:00:09</itunes:duration>
+      <itunes:image href="https://radiostudent.si/sites/default/files/styles/orginal_exif_rotacija/public/2026-11/pritiskavec.png?itok=-BYNtvmD"/>
+    </item>
     <item>
       <title><![CDATA[Sam še eno rundo]]></title>
       <description><![CDATA[<p>Prisluhnite srečanju anonimnih odvisnikov, ki so delili svoje izkušnje z <em>Moonlighter 2: The Engless Vault </em>in <em>Vampire Crawlers: The Turbo Wildcard from Vampire Survivors</em>.</p><p>&nbsp;</p><p>&nbsp;</p>]]></description>
