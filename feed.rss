@@ -4,7 +4,7 @@
     <description><![CDATA[Radijska oddaja o računalniških igrah in z njimi povezanimi družbenimi fenomeni.]]></description>
     <link>https://radiostudent.si/kultura/pritiskavec-gold</link>
     <generator>mzgajner/digestor</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 17:58:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:03:37 GMT</lastBuildDate>
     <author><![CDATA[Domen Mohorič, Rasto Pahor, Tadej Pavkovič in Mato Žgajner]]></author>
     <pubDate>Tue, 08 Dec 2026 19:00:00 GMT</pubDate>
     <copyright><![CDATA[Radio Študent, 2024]]></copyright>
@@ -34,6 +34,9 @@
       <pubDate>Tue, 08 Dec 2026 19:00:00 GMT</pubDate>
       <enclosure url="https://radiostudent.si/sites/default/files/posnetki/pritiskavec-gold/2026-12-08-pritiskavec-gold-2026-v-vzvratnem-ogledalu.mp3" length="141215913" type="audio/mpeg"/>
       <dc:description>&lt;p&gt;Tako kot vsa družabna omrežja tudi Pritiskavec ob koncu leta prinaša povzetek zadnjih dvanajstih mesecev. Pokomentirali bomo naslove, preigrane za potrebe oddaje; tiste, ki smo jih samotno predrkavali brez skupinske analize; pa tudi one, ki so nam ušli ali še vedno čakajo na backlogu.&lt;/p&gt;</dc:description>
+      <podcast:transcript url="https://pritiskavec.z0.si/podcast/transcripts/112999.vtt" type="text/vtt" language="sl"/>
+      <podcast:transcript url="https://pritiskavec.z0.si/podcast/transcripts/112999.srt" type="application/x-subrip" language="sl"/>
+      <podcast:transcript url="https://pritiskavec.z0.si/podcast/transcripts/112999.json" type="application/json" language="sl"/>
       <itunes:author>Domen Mohorič, Rasto Pahor, Tadej Pavković in Mato Žgajner</itunes:author>
       <itunes:subtitle>Zavijamo preteklo leto v darilni papir in gledamo naprej</itunes:subtitle>
       <itunes:summary>Zavijamo preteklo leto v darilni papir in gledamo naprej</itunes:summary>
